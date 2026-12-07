@@ -110,5 +110,54 @@ window.DESIGN_CATALOGUE = [
         "utility": 3
       }
     ]
+  },
+  {
+    "id": "four-shadow-buttons",
+    "title": "The four-shadow button",
+    "description": "How four lighting layers, a subtle gradient and a tactile pressed state transform a flat button. Includes an interactive CSS generator, comparisons and design-system guidance.",
+    "category": "Interface design",
+    "tags": [
+      "CSS",
+      "Buttons",
+      "Lighting",
+      "Microinteractions",
+      "Design systems",
+      "Accessibility"
+    ],
+    "date": "2026-12-07",
+    "difficulty": 2,
+    "demoCount": 4,
+    "source": "https://www.instagram.com/reel/DeeuCXtNkjL/",
+    "url": "reports/four-shadow-buttons.html",
+    "cover": "assets/four-shadow-buttons.svg",
+    "techniques": [
+      {
+        "id": "layered-button-shadows",
+        "title": "Four-layer button lighting",
+        "trigger": "Configuration",
+        "category": "Surface design",
+        "difficulty": 2,
+        "impact": 8,
+        "utility": 7
+      },
+      {
+        "id": "pressed-state",
+        "title": "Tactile pressed state",
+        "trigger": "Press / keyboard",
+        "category": "Microinteractions",
+        "difficulty": 2,
+        "impact": 7,
+        "utility": 9
+      },
+      {
+        "id": "button-css-generator",
+        "title": "Button CSS generator",
+        "trigger": "Toggle / slider",
+        "category": "Design systems",
+        "difficulty": 3,
+        "impact": 7,
+        "utility": 9
+      }
+    ]
   }
 ];
