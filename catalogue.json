@@ -159,5 +159,54 @@
         "utility": 9
       }
     ]
+  },
+  {
+    "id": "strategic-accent-colour",
+    "title": "One colour that surprises",
+    "description": "Three before-and-after palette studies and a live accent colour generator. Explore how a single contrasting hue changes visual hierarchy, action emphasis and brand cohesion.",
+    "category": "Visual design",
+    "tags": [
+      "Colour",
+      "CSS",
+      "Visual hierarchy",
+      "Design systems",
+      "Accessibility",
+      "Branding"
+    ],
+    "date": "2026-12-07",
+    "difficulty": 2,
+    "demoCount": 4,
+    "source": "https://www.instagram.com/reel/DfXTi-Yoveg/",
+    "url": "reports/strategic-accent-colour.html",
+    "cover": "assets/strategic-accent-colour.svg",
+    "techniques": [
+      {
+        "id": "accent-colour",
+        "title": "Strategic accent colour",
+        "trigger": "Palette comparison",
+        "category": "Colour theory",
+        "difficulty": 2,
+        "impact": 9,
+        "utility": 8
+      },
+      {
+        "id": "colour-distribution",
+        "title": "Colour distribution and scarcity",
+        "trigger": "Placement",
+        "category": "Visual hierarchy",
+        "difficulty": 2,
+        "impact": 8,
+        "utility": 8
+      },
+      {
+        "id": "palette-generator",
+        "title": "Accessible colour token generator",
+        "trigger": "Colour picker / select",
+        "category": "Design systems",
+        "difficulty": 3,
+        "impact": 8,
+        "utility": 9
+      }
+    ]
   }
 ]
