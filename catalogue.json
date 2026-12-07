@@ -278,5 +278,209 @@
         "utility": 10
       }
     ]
+  },
+  {
+    "id": "ui-refinement-checklist",
+    "title": "20 ways to refine an interface",
+    "description": "A practical UI polish audit covering content, hierarchy, typography, spacing, design systems and interaction feedback. Seven working studies and a saved 20-point checklist.",
+    "category": "Interface design",
+    "tags": [
+      "UI design",
+      "CSS",
+      "Typography",
+      "Visual hierarchy",
+      "Design systems",
+      "Accessibility",
+      "Microinteractions",
+      "UX audit"
+    ],
+    "date": "2026-12-07",
+    "difficulty": 3,
+    "demoCount": 7,
+    "source": "https://www.instagram.com/reel/DfcnAJFhAa1/",
+    "url": "reports/ui-refinement-checklist.html",
+    "cover": "assets/ui-refinement-checklist.svg",
+    "techniques": [
+      {
+        "id": "ui-refinement-1",
+        "title": "Remove filler badges",
+        "trigger": "Design review",
+        "category": "Content",
+        "difficulty": 2,
+        "impact": 8,
+        "utility": 9
+      },
+      {
+        "id": "ui-refinement-2",
+        "title": "Drop redundant labels",
+        "trigger": "Design review",
+        "category": "Content",
+        "difficulty": 2,
+        "impact": 8,
+        "utility": 9
+      },
+      {
+        "id": "ui-refinement-3",
+        "title": "Avoid arbitrary italics",
+        "trigger": "Design review",
+        "category": "Typography",
+        "difficulty": 2,
+        "impact": 8,
+        "utility": 9
+      },
+      {
+        "id": "ui-refinement-4",
+        "title": "Reserve monospace for a reason",
+        "trigger": "Design review",
+        "category": "Typography",
+        "difficulty": 3,
+        "impact": 8,
+        "utility": 9
+      },
+      {
+        "id": "ui-refinement-5",
+        "title": "Use a design system",
+        "trigger": "Design review",
+        "category": "System",
+        "difficulty": 3,
+        "impact": 8,
+        "utility": 9
+      },
+      {
+        "id": "ui-refinement-6",
+        "title": "Show the actual product",
+        "trigger": "Design review",
+        "category": "Hierarchy",
+        "difficulty": 3,
+        "impact": 8,
+        "utility": 9
+      },
+      {
+        "id": "ui-refinement-7",
+        "title": "Enlarge the main feature",
+        "trigger": "Design review",
+        "category": "Hierarchy",
+        "difficulty": 2,
+        "impact": 8,
+        "utility": 9
+      },
+      {
+        "id": "ui-refinement-8",
+        "title": "Group with spacing",
+        "trigger": "Design review",
+        "category": "Layout",
+        "difficulty": 2,
+        "impact": 8,
+        "utility": 9
+      },
+      {
+        "id": "ui-refinement-9",
+        "title": "Make the headline specific",
+        "trigger": "Design review",
+        "category": "Content",
+        "difficulty": 2,
+        "impact": 8,
+        "utility": 9
+      },
+      {
+        "id": "ui-refinement-10",
+        "title": "Emphasize the primary CTA",
+        "trigger": "Design review",
+        "category": "Hierarchy",
+        "difficulty": 2,
+        "impact": 8,
+        "utility": 9
+      },
+      {
+        "id": "ui-refinement-11",
+        "title": "Use a purposeful accent colour",
+        "trigger": "Design review",
+        "category": "Hierarchy",
+        "difficulty": 2,
+        "impact": 8,
+        "utility": 9
+      },
+      {
+        "id": "ui-refinement-12",
+        "title": "Keep icons consistent",
+        "trigger": "Design review",
+        "category": "System",
+        "difficulty": 2,
+        "impact": 8,
+        "utility": 9
+      },
+      {
+        "id": "ui-refinement-13",
+        "title": "Remove unnecessary embellishments",
+        "trigger": "Design review",
+        "category": "Layout",
+        "difficulty": 2,
+        "impact": 8,
+        "utility": 9
+      },
+      {
+        "id": "ui-refinement-14",
+        "title": "Calculate concentric corner radii",
+        "trigger": "Design review",
+        "category": "Layout",
+        "difficulty": 3,
+        "impact": 8,
+        "utility": 9
+      },
+      {
+        "id": "ui-refinement-15",
+        "title": "Improve text contrast",
+        "trigger": "Design review",
+        "category": "Typography",
+        "difficulty": 3,
+        "impact": 8,
+        "utility": 9
+      },
+      {
+        "id": "ui-refinement-16",
+        "title": "Wrap headline text intentionally",
+        "trigger": "Design review",
+        "category": "Typography",
+        "difficulty": 3,
+        "impact": 8,
+        "utility": 9
+      },
+      {
+        "id": "ui-refinement-17",
+        "title": "Align by eye as well as geometry",
+        "trigger": "Design review",
+        "category": "Layout",
+        "difficulty": 3,
+        "impact": 8,
+        "utility": 9
+      },
+      {
+        "id": "ui-refinement-18",
+        "title": "Use tabular numerals for changing values",
+        "trigger": "Design review",
+        "category": "Typography",
+        "difficulty": 3,
+        "impact": 8,
+        "utility": 9
+      },
+      {
+        "id": "ui-refinement-19",
+        "title": "Provide loading states",
+        "trigger": "Design review",
+        "category": "Feedback",
+        "difficulty": 3,
+        "impact": 8,
+        "utility": 9
+      },
+      {
+        "id": "ui-refinement-20",
+        "title": "Animate useful feedback",
+        "trigger": "Design review",
+        "category": "Feedback",
+        "difficulty": 3,
+        "impact": 8,
+        "utility": 9
+      }
+    ]
   }
 ]
