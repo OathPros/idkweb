@@ -208,5 +208,75 @@
         "utility": 9
       }
     ]
+  },
+  {
+    "id": "creative-graphics-libraries",
+    "title": "Five graphics libraries worth knowing",
+    "description": "Verified repositories, live upstream demos and interactive concept studies for Liquid Logo, Three Geospatial, vgpu, WebGL Fluid Simulation and React Three Fiber.",
+    "category": "Creative development",
+    "tags": [
+      "WebGL",
+      "WebGPU",
+      "Three.js",
+      "React",
+      "Shaders",
+      "Canvas",
+      "GIS",
+      "AI agents",
+      "Open source"
+    ],
+    "date": "2026-12-07",
+    "difficulty": 9,
+    "demoCount": 5,
+    "source": "https://www.instagram.com/reel/DgAxaTNR1QZ/",
+    "url": "reports/creative-graphics-libraries.html",
+    "cover": "assets/creative-graphics-libraries.svg",
+    "techniques": [
+      {
+        "id": "liquid-logo",
+        "title": "Liquid Logo",
+        "trigger": "Interactive concept / official demo",
+        "category": "Logo animation / shaders",
+        "difficulty": 4,
+        "impact": 9,
+        "utility": 6
+      },
+      {
+        "id": "three-geospatial",
+        "title": "Three Geospatial",
+        "trigger": "Interactive concept / official demo",
+        "category": "GIS / atmosphere / volumetric clouds",
+        "difficulty": 9,
+        "impact": 10,
+        "utility": 7
+      },
+      {
+        "id": "vgpu",
+        "title": "vgpu",
+        "trigger": "Interactive concept / official demo",
+        "category": "WebGPU / WGSL / agent tooling",
+        "difficulty": 8,
+        "impact": 9,
+        "utility": 8
+      },
+      {
+        "id": "webgl-fluid",
+        "title": "WebGL Fluid Simulation",
+        "trigger": "Interactive concept / official demo",
+        "category": "GPU fluid dynamics / pointer interaction",
+        "difficulty": 6,
+        "impact": 9,
+        "utility": 5
+      },
+      {
+        "id": "react-three-fiber",
+        "title": "React Three Fiber",
+        "trigger": "Interactive concept / official demo",
+        "category": "React / Three.js scene renderer",
+        "difficulty": 7,
+        "impact": 10,
+        "utility": 10
+      }
+    ]
   }
 ]
